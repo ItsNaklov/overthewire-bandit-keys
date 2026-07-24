@@ -59,3 +59,9 @@
 29. Bandit level 29 password: Em7eGtqaMySwNFjCpwzzHhLhospOcdt0
 
 30. Bandit level 30 password: jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX
+
+31. Bandit level 31 password: 82NkymblpGBYmIXG6ZQ8YldBYstHpfUf
+
+32. Bandit level 32 password: pWuj5jBQ6IgV0NXwiH6g1pXRF8S1YvbT this one was little bit annoying about git and push.
+
+33. Bandit level 33 password: u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM
