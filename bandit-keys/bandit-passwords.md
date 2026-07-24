@@ -65,3 +65,5 @@
 32. Bandit level 32 password: pWuj5jBQ6IgV0NXwiH6g1pXRF8S1YvbT this one was little bit annoying about git and push.
 
 33. Bandit level 33 password: u4P2CyPOwPGLe94RdD9Uo2FxFwvnFswM
+
+Bandit journey is over. Overall it was great I think It should be repeated at least every year!
