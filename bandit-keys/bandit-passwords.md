@@ -57,3 +57,5 @@
 28. Bandit level 28 password: y8Yd2ssKcpHpud7UvOSOxwamRMzIGIeQ
 
 29. Bandit level 29 password: Em7eGtqaMySwNFjCpwzzHhLhospOcdt0
+
+30. Bandit level 30 password: jq9Dfg2rXsfYsWMgFuKlXhphjdH7USgX
